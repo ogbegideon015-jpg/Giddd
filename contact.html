@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — BossGiddy Group Limited</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">BossGiddy Group Ltd</a>
+      <nav class="nav">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact Us</h1>
+    <p>We'd love to discuss your project. Fill the form and we'll get back to you.</p>
+    <div class="grid-2">
+      <section>
+        <h3>Office</h3>
+        <p><strong>Address:</strong> Suite C2,Fudie mall plaza Along Mike Adenuga way, Jabi , Abuja.</p>
+        <p><strong>Phone:</strong> +234-8162513797/+234-8110462209</p>
+        <p><strong>Email:</strong> bossgiddygroup@gmail.com</p>
+      </section>
+      <section>
+        <h3>Send us a message</h3>
+
+        <!-- Netlify form -->
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thankyou.html">
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hidden"><label>Don’t fill this out: <input name="bot-field"></label></p>
+
+          <label>Name<input name="name" type="text" required></label>
+          <label>Email<input name="email" type="email" required></label>
+          <label>Phone<input name="phone" type="text"></label>
+          <label>Subject<input name="subject" type="text"></label>
+          <label>Message<textarea name="message" required></textarea></label>
+          <p><button class="btn" type="submit">Send Message</button></p>
+        </form>
+
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div><strong>BossGiddy Group Limited</strong></div>
+    </div>
+    <div class="copyright">© 2025 BossGiddy Group Limited</div>
+  </footer>
+</body>
+</html>
